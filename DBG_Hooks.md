@@ -1,6 +1,6 @@
 IDADebugger 继承了DBG_Hooks，并且继承了很多方法
 
-` python
+``` python
 class DBG_Hooks(object):
     """
     Proxy of C++ DBG_Hooks class
@@ -144,4 +144,4 @@ class DBG_Hooks(object):
         self.this.disown()
         _idaapi.disown_DBG_Hooks(self)
         return weakref_proxy(self)
-`
+```
